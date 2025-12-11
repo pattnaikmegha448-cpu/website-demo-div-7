@@ -1,0 +1,95 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, rgba(255, 192, 203, 0.7) 0%, rgba(255, 105, 180, 0.7) 50%, rgba(255, 20, 147, 0.7) 100%), 
+                        url('https://media.istockphoto.com/id/1401527141/vector/seamless-pattern-toy-cute-pink-background.jpg?s=612x612&w=0&k=20&c=hDsRLotiKVufx5FCSem9MYprrAH_E1Jjfus4fq1d35k=') repeat;
+            background-size: auto;
+            color: #8b0000;
+            min-height: 100vh;
+        }
+        .navbar {
+            background: rgba(255, 182, 193, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.8rem;
+            color: #dc143c !important;
+        }
+         .navbar-brand img {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+        .hero {
+            background: linear-gradient(45deg, #ffb6c1, #ff69b4, #ff1493);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            border-radius: 0 0 50% 50%;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
+        }
+        .hero h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .btn-primary {
+            background-color: #dc143c;
+            border-color: #dc143c;
+            border-radius: 25px;
+            padding: 10px 30px;
+            font-weight: 600;
+        }
+        .btn-primary:hover {
+            background-color: #b22222;
+        }
+        .section {
+            padding: 60px 0;
+            background: rgba(255, 255, 255, 0.8);
+            margin: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .category-card {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+            background: rgba(255, 228, 225, 0.9);
+            margin-bottom: 20px;
+            border: 2px solid #ffb6c1;
+        }
+        .category-card:hover {
+            transform: scale(1.05);
+            background: rgba(255, 182, 193, 0.9);
+        }
+         
+        .category-card img {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 15px;
+        }
+        .footer {
+            background: linear-gradient(45deg, #ffb6c1, #ff69b4);
+            padding: 30px 0;
+            text-align: center;
+            color: #8b0000;
+            border-radius: 50% 50% 0 0;
+        }
+        .footer p {
+            margin: 0;
+            font-weight: 600;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .contact-info div {
+            text-align: center;
+        }
+        h2 {
+            color: #dc143c;
+        }
